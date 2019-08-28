@@ -1,7 +1,19 @@
 Sensemakers Amsterdam have selected a demo board to be used on various educational projects.
+
+The board can be purchased on AliExpress:
+* https://www.aliexpress.com/item/33005390978.html
+* https://www.aliexpress.com/item/33038593313.html
+
 The board contains:
-* an ESP8266 WiFi enabled MCU on an ESP-12f daughterboard;
-* a 4 pin plug-in connector with ground, 3.3V, GPIOxx (SCL) and GPIOyy (SDA)
-* a Yiwei Tech 128 * 64 pixel monochrome OLED display ;
+* an ESP8266 WiFi enabled MCU with <TBD>MB flash on an ESP-12f daughter board [https://wiki.ai-thinker.com/_media/esp8266/a014ps01.pdf];
+* a 4 pin plug-in connector with ground, 3.3V, GPIO14 (SCL) and GPIO2 (SDA), normally used for the OLED display;
+* a Yiwei Tech 128 * 64 pixel monochrome I2C OLED display on address 0x78;
 * a 3 pin plug-in connector with ground, 3.3V and GPIO5, meant for an DHT11 or DHT22 temperature/pressure sensor;
 * a CH340C USB to serial interface;
+* Power 5V from the USB and 3.3V from an on-board 1117-3.3 regulator;
+* Power on/off switch and power-on led;
+* All relevant ESP8266 pins broken-out to male headers;
+* Green led on GPIO4 (low = on)
+
+
+
