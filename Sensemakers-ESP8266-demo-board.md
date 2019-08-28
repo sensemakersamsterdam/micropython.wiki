@@ -12,7 +12,7 @@ The board contains:
 * Power on/off switch and power-on led;
 * All relevant ESP8266 pins broken-out to male headers;
 * Green LED on GPIO4 (low = on);
-* Blue LED on ESP-12 daughter board on GPIO2.
+* Blue LED on ESP-12 daughter board on GPIO2. Since GPIO2 is also used as SDA, this LED cannot be used when I2C to the OLED display is in use.
 
 For use with micropython (gory details are [here](https://github.com/micropython/micropython)) Sensemakers has devloped a library. 
 
