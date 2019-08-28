@@ -1,8 +1,6 @@
 Sensemakers Amsterdam have selected a demo board to be used on various educational projects.
 
-The board can be purchased on AliExpress:
-* https://www.aliexpress.com/item/33005390978.html
-* https://www.aliexpress.com/item/33038593313.html
+The board can be purchased on AliExpress [here](https://www.aliexpress.com/item/33005390978.html) and [here](https://www.aliexpress.com/item/33038593313.html)
 
 The board contains:
 * an ESP8266 WiFi enabled MCU with <TBD>MB flash on an ESP-12f daughter board [https://wiki.ai-thinker.com/_media/esp8266/a014ps01.pdf];
