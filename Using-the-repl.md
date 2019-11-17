@@ -1,8 +1,11 @@
 **ToDo** - elaborate including the web repl
 
-One method is to connect a putty serial console screen to the board's USB port at 115200 baud (8 bit, 1 stop bit, no flow control).
-Press reset and the repl should appear.  The prompt looks like >>>.
-Then type:
+One method is to connect a **putty** serial console screen to the board's USB port at 115200 baud (8 bit, 1 stop bit, no flow control). Press reset and the repl should appear.
+
+You can also use **rshell**.  The command to enter REPL is: repl.  No need to press reset in this case.
+
+The REPL prompt looks like >>> (or ... when in continuation mode).
+When in the REPL type:
 
        print('Hello <your name here>!')
 
